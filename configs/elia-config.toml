@@ -1,0 +1,24 @@
+# Elia sample config — local Ollama models via the OpenAI-compatible API.
+# Location (typical): ~/.config/elia/config.toml
+# NOTE: verify key names against your installed Elia version; schemas
+# change between releases.
+
+default_model = "qwen-coder"
+
+[[models]]
+name = "qwen-coder"
+display_name = "Qwen 2.5 Coder (local)"
+api_base = "http://localhost:11434/v1"
+api_key = "ollama"          # Ollama ignores the value; field must exist
+
+[[models]]
+name = "deepseek-review"
+display_name = "DeepSeek R1 review (local)"
+api_base = "http://localhost:11434/v1"
+api_key = "ollama"
+
+[[models]]
+name = "gemma3:4b"
+display_name = "Gemma 3 4B (local)"
+api_base = "http://localhost:11434/v1"
+api_key = "ollama"
